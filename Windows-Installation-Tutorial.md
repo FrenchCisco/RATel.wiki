@@ -13,6 +13,8 @@ Si vous voulez compiler des RATs (client) depuis Windows il est indispensable d'
 Une fois, toutes les dépendances de MinGw installée, copié le chemin du dossier ou se trouvent les binaires de MinGw normalement  C:\MinGw\bin puis enregistrer ce répertoire dans la variable système PATH.
 ##### Pic:
 ![mingw setup](https://github.com/FrenchCisco/RATel/blob/main/docs/pics/tuto_mingw_2.png)
+![path var](https://github.com/FrenchCisco/RATel/blob/main/docs/pics/6.png)
+
 
 #### **Python3:**
 

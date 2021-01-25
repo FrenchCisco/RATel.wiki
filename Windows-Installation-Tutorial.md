@@ -1,9 +1,9 @@
 
 ---
-#### Installation et configuration de toutes les dépendances sur Windows:
+### Installation et configuration de toutes les dépendances sur Windows:
 
-##### Première étape :  Télécharger et installer Python3 et MinGw.
-###### **MinGw:**
+#### Première étape :  Télécharger et installer Python3 et MinGw.
+##### **MinGw:**
 
 Si vous voulez compiler des RATs (client) depuis Windows il est indispensable d'avoir MinGw sur votre machine.
 
@@ -11,7 +11,7 @@ Si vous voulez compiler des RATs (client) depuis Windows il est indispensable d'
 - Une fois MinGwInstaller installée, exécutée MinGwInstaller puis cocher "mingw32-gcc-g++" ensuite cliquer sur "installation" puis cliquer sur "Changes".
 
 Une fois, toutes les dépendances de MinGw installée, copié le chemin du dossier ou se trouvent les binaires de MinGw normalement  C:\MinGw\bin puis enregistrer ce répertoire dans la variable système PATH.
-###### **Python3:**
+##### **Python3:**
 
 Vous devez posséder Python3 sur votre machine, car le server  (RATelServer.py)  et le generator (RATelGenerator.py) sont tous les deux coder en Python3.
 
@@ -22,14 +22,14 @@ Assurez-vous que Python et G++ (MinGw) peuvent bien s'exécuter depuis la comman
 PHOTO
 
 ---
-##### Secondes étape : Télécharger le dépôt RATel.
+#### Secondes étape : Télécharger le dépôt RATel.
 - Rendez-vous sur https://github.com/FrenchCisco/RATel
 - Cliquer sur "Code" puis cliquer sur "Download ZIP"
 - Une fois le dépôt téléchargé, vous devez obtenir un fichier zip. 
 - Extrayez le fichier zip. 
 
 ---
-##### Troisième étape : Exécuter le win_setup.py
+#### Troisième étape : Exécuter le win_setup.py
 - Aller sur le dossier "RATel" precedament telecharger et dezipper .
 - Puis lancer le script "win_setup.py"
 

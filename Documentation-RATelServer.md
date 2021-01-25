@@ -26,11 +26,10 @@ Cela permet en cas de problèmes de réseau ou autre, d'identifier et de reconne
 
 ---
 
-## Exemple de commande
-|Commande|Explication|
-|--------|-----------|
-|`dir`|
-```
-dir
-```
+### Exemple de commande
+
+`$ /usr/bin/python3 RATelServer.py --port 8888 --password LinuxIsBestOS --time 120 --clean`
+
+Cette commande permet d'écouter sur le port 8888, déchiffrer et chiffrer les données avec le mot de passe LinuxIsBestOS, ping toutes les 2 minutes le client et supprime-les données de base de données. 
+
 

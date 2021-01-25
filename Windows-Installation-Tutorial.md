@@ -11,6 +11,9 @@ Si vous voulez compiler des RATs (client) depuis Windows il est indispensable d'
 - Une fois MinGwInstaller installée, exécutée MinGwInstaller puis cocher "mingw32-gcc-g++" ensuite cliquer sur "installation" puis cliquer sur "Changes".
 
 Une fois, toutes les dépendances de MinGw installée, copié le chemin du dossier ou se trouvent les binaires de MinGw normalement  C:\MinGw\bin puis enregistrer ce répertoire dans la variable système PATH.
+##### Pic:
+![mingw setup](https://github.com/FrenchCisco/RATel/blob/main/docs/pics/tuto_mingw_2.png)
+
 ##### **Python3:**
 
 Vous devez posséder Python3 sur votre machine, car le server  (RATelServer.py)  et le generator (RATelGenerator.py) sont tous les deux coder en Python3.

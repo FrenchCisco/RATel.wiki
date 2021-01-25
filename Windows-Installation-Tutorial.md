@@ -15,6 +15,7 @@ Une fois, toutes les dépendances de MinGw installée, copié le chemin du dossi
 
 Assurez-vous que Python et G++ (MinGw) peuvent bien s'exécuter depuis la commande Windows, si l'un des programmes ne s'exécute pas, alors ajouter le chemin du programme dans la variable PATH de votre système. 
 PHOTO DE MA BITE ROMAIN
+
 ---
 ##### Secondes étape : Télécharger le dépôt RATel.
 - Rendez-vous sur https://github.com/FrenchCisco/RATel

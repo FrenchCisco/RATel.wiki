@@ -6,7 +6,7 @@
 ###### **MinGw:**
 - Rendez-vous sur https://sourceforge.net/projects/mingw/ puis télécharger  et installer MinGwInstaller.
 - Une fois MinGwInstaller installée, exécutée MinGwInstaller puis cocher "mingw32-gcc-g++" ensuite cliquer sur "installation" puis cliquer sur "Changes".
-- 
+
 Une fois, toutes les dépendances de MinGw installée, copié le chemin du dossier ou se trouvent les binaires de MinGw normalement  C:\MinGw\bin puis enregistrer ce répertoire dans la variable système PATH.
 ###### **Python3:**
 - Rendez-vous sur  https://www.python.org/downloads/windows/  pour  télécharger  Python 3 en fonction de votre architecture.

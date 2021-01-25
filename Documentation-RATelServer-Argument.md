@@ -33,12 +33,4 @@ Cela permet en cas de problèmes de réseau ou autres, d'identifier et de reconn
 Cette commande permet d'écouter sur le port 8888, déchiffrer et chiffrer les données avec le mot de passe LinuxIsBestOS, ping toutes les 2 minutes le client et supprimer les données de base de données. 
 
 
-## Documentations
-- **Installations:** 
-    - [Windows Installation](https://github.com/FrenchCisco/RATel/wiki/Windows-Installation-Tutorial)
-    - [Linux Installation](https://github.com/FrenchCisco/RATel/wiki/Windows-Installation-Tutorial)
-- [**RATelServer:**](https://github.com/FrenchCisco/RATel/wiki/Windows-Installation-Tutorial)
-- **RATelGenerator:**
-- **Simple usage:**
-- **Advanced usage:**
 ---

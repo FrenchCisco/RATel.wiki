@@ -1,11 +1,11 @@
-**Cette documentation est basée sur une configuration Debian, les étapes de cette documentation seras donc identique pour les distributions dérivée de Debian comme Kali Linux, Ubuntu, Tails, PureOSl, etc. Je n'ai pas fait de documentation pour les autres distributions, mais le principe reste le même.** 
+**Cette documentation est basée sur une configuration Debian, les étapes de cette documentation sera donc identique pour les distributions dérivées de Debian comme Kali Linux, Ubuntu, Tails, PureOSl, etc. Je n'ai pas fait de documentation pour les autres distributions, mais le principe reste le même.** 
 
 
 ## Installation et configuration de toutes les dépendances sur Debian:
 
 
 #### Première étape : Télécharger et installer Git, Python3 et MinGw.
-1.  Pour éviter tous problèmes mettez à jour votre système.
+1.  Pour éviter tout problème, mettez à jour votre système.
 ```
 $ sudo apt-get update && sudo apt-get upgrade
 ```
@@ -15,7 +15,7 @@ $ sudo apt-get install git python3 pip3 mingw-w64
 ```
 ---
 
-#### Secondes étape : Cloner le dépôt RATel.
+#### Seconde étape : Cloner le dépôt RATel.
 
 1. git clone https://github.com/FrenchCisco/RATel
 

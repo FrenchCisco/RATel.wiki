@@ -7,9 +7,21 @@ Le fonctionnement du serveur peut varier en fonction des arguments passé, c'es
 
 Lors de la connexion d'un nouveau client sur le serveur, le client envoie les premières informations : le token, le dossier actuel du RAT, les droits de l'utilisateur et le login de l'utilisateur. Cette étape est appelée HANDSHAKE. 
 
-À chaque nouveau client le serveur attribut un ID qui est présenter comme un numéro de session. 
+À chaque nouveau client, le serveur attribut un ID qui est présenter comme un numéro de session. 
 Une fois le HANDSHAKE fini, le serveur stock toutes les informations reçue (Numéro de session, adresse IP, port, chemin du RAT, les droits de l'utilisateur et login de l'utilisateur) dans un base de donnée SQLite.
 
 Cela permet en cas de problèmes de réseau ou autre, d'identifier et de reconnecter les clients au serveur.
 
 ---
+## Arguments:  
+|Argument|Syntax|Example|Commant|
+|--------|------|-------|-------|
+|**-i** / **--ip**| `--ip <ip of server>`| `-i 127.0.0.1`|The ip address of the server, cela est pratique si vous avez plusieurs adresses IP.
+|**-p** / **--port**| `--port <port of server>`| `--port 4444`| Le port d'écoute du serveur.|
+|**-t** / **--time** | `--time <seconds>`| `--time 120` | Le nombre de secondes d'envoi automatique d'un messages pour vérifier si la connexion est vivante ou morte.|
+|**-pa** /**--password** | `--password <your password>` | `--password ciscoTheBoss` | Le mot de passe pour chiffrer et déchiffrer les données sur le réseau. Si le mot de passe n'est pas le même que le client alors il sera impossible de déchiffrer les messages|
+|**-c** / **--clean**| `--clean`|`--clean`| Nettoie toutes les données dans la base de données SQLite. |
+|**-d** / **--display** | `--display` | `--display`| Désactive l'affichage des informations sur le client (déconnexion et connexion entrante).|
+|**-h** / **--help**| `--help`|`--help` | show this help message|
+
+***

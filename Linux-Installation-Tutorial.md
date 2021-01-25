@@ -32,5 +32,5 @@ $ cd RATel/setup
 
 ```
 
-$ pip3 -r requirement.txt
+$ pip3 install -r requirement.txt
 ```

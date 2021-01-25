@@ -1,4 +1,3 @@
-# Windows Installation Tutorial
 
 ---
 #### Installation et configuration de toutes les dépendances sur Windows:

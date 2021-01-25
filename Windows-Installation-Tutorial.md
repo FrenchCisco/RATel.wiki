@@ -11,7 +11,7 @@ Si vous voulez compiler des RATs (client) depuis Windows il est indispensable d'
 - Une fois MinGwInstaller installée, exécutée MinGwInstaller puis cocher "mingw32-gcc-g++" ensuite cliquer sur "installation" puis cliquer sur "Changes".
 
 Une fois, toutes les dépendances de MinGw installée, copié le chemin du dossier ou se trouvent les binaires de MinGw normalement  C:\MinGw\bin puis enregistrer ce répertoire dans la variable système PATH.
-##### Pic:
+##### Pics:
 ![mingw setup](https://github.com/FrenchCisco/RATel/blob/main/docs/pics/tuto_mingw_2.png)
 <br/>
 <br/>
@@ -34,7 +34,7 @@ PHOTO
 - Cliquer sur "Code" puis cliquer sur "Download ZIP"
 - Une fois le dépôt téléchargé, vous devez obtenir un fichier zip. 
 - Extrayez le fichier zip. 
-##### Pics:
+##### Pic:
 ![download](https://github.com/FrenchCisco/RATel/blob/main/docs/pics/down_code.png)
 
 ---
@@ -46,4 +46,6 @@ Le script "win_setup.py" permet d'installer toutes les librairies Python, puis d
 
 Si vous obtenez "Finished installation" cela veut  dire que toutes les dépendances pour le projet RATel sont installées sur votre machine. Si vous obtenez un message d'erreur, vérifier toutes les étapes précédemment cité dans ce tutoriel. Si malgré cela vous obtenez toujours un message erreur, laisser moi une issue sur https://github.com/FrenchCisco/RATel/issues.
 
+##### Pic:
+![win setup](https://github.com/FrenchCisco/RATel/blob/main/docs/pics/setup1.png)
 ---

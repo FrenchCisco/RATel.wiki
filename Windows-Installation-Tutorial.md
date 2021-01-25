@@ -27,6 +27,8 @@ PHOTO
 - Cliquer sur "Code" puis cliquer sur "Download ZIP"
 - Une fois le dépôt téléchargé, vous devez obtenir un fichier zip. 
 - Extrayez le fichier zip. 
+##### Pics:
+![download](https://github.com/FrenchCisco/RATel/blob/main/docs/pics/down_code.png)
 
 ---
 #### Troisième étape : Exécuter le win_setup.py

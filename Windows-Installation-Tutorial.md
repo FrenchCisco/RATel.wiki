@@ -2,7 +2,7 @@
 
 ---
 #### Installation et configuration de toutes les dépendances sur Windows:
----
+
 ##### Première étape :  Télécharger et installer Python3 et MinGw.
 ###### MinGw:
 - Rendez-vous sur https://sourceforge.net/projects/mingw/ puis télécharger  et installer MinGwInstaller.
@@ -30,3 +30,5 @@ PHOTO DE MA BITE ROMAIN
 Le script "win_setup.py" permet d'installer toutes les librairies Python, puis de vérifier si MinGw et Python est bien accessible depuis la commande Windows.
 
 Si vous obtenez "Finished installation" cela veut  dire que toutes les dépendances pour le projet RATel sont installées sur votre machine. Si vous obtenez un message d'erreur, vérifier toutes les étapes précédemment cité dans ce tutoriel. Si malgré cela vous obtenez toujours un message erreur, laisser moi une issue sur https://github.com/FrenchCisco/RATel/issues.
+
+---

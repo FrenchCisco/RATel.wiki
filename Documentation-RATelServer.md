@@ -24,4 +24,13 @@ Cela permet en cas de problèmes de réseau ou autre, d'identifier et de reconne
 |**-d** / **--display** | `--display` | `--display`| Désactive l'affichage des informations sur le client (déconnexion et connexion entrante).|
 |**-h** / **--help**| `--help`|`--help` | show this help message|
 
-***
+---
+
+## Exemple de commande
+|Commande|Explication|
+|--------|-----------|
+|`dir`|
+```
+dir
+```
+

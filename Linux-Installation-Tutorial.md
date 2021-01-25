@@ -11,7 +11,7 @@ $ sudo apt-get update && sudo apt-get upgrade
 ```
 2. Installer Git, Python3, Pip3 et Mingw-w64:
 ```
-$ sudo apt-get install git python3 pip3 mingw-w64
+$ sudo apt-get install git python3 python3-pip mingw-w64
 ```
 ---
 

@@ -10,7 +10,9 @@
 
 Une fois, toutes les dépendances de MinGw installée, copié le chemin du dossier ou se trouvent les binaires de MinGw normalement  C:\MinGw\bin puis enregistrer ce répertoire dans la variable système PATH.
 ###### **Python3:**
+
 **Vous devez posséder Python3 sur votre machine, car le server  (RATelServer.py)  et le generator (RATelGenerator.py) sont tous les deux coder en Python#.**
+
 - Rendez-vous sur  https://www.python.org/downloads/windows/  pour  télécharger  Python 3 en fonction de votre architecture.
 - Installer Python3.
 

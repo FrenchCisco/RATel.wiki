@@ -13,9 +13,7 @@ Si vous voulez compiler des RATs (client) depuis Windows il est indispensable d'
 
 ##### Pics:
 ![mingw setup](https://github.com/FrenchCisco/RATel/blob/main/docs/pics/tuto_mingw_2.png)
-<br/>
-<br/>
-![path var](https://github.com/FrenchCisco/RATel/blob/main/docs/pics/6.png)
+
 
 
 #### **Python3:**
@@ -26,7 +24,7 @@ Vous devez posséder Python3 sur votre machine, car le server  (RATelServer.py) 
 2. Installer Python3.
 
 Assurez-vous que Python et G++ (MinGw) peuvent bien s'exécuter depuis la commande Windows, si l'un des programmes ne s'exécute pas, alors ajouter le chemin du programme dans la variable PATH de votre système. 
-PHOTO
+![path var](https://github.com/FrenchCisco/RATel/blob/main/docs/pics/6.png)
 
 ---
 ### Secondes étape : Télécharger le dépôt RATel.

@@ -31,7 +31,7 @@ Le mode session permet de sélectionner une session(client) et de pouvoir intera
 |--------|------|-------|-------|
 |**-c** |`-c "command"`|`-c "ipconfig /all"` | Exécute une seul commande est renvoi le résultat.|
 |**--command** |`--command`|`--command` | Démarre une invite de commande (cmd .exe) sur la machine distante.|
-|**--powershell** |`--powershell`            s|`--powershell` | Démarre une command Powershell (powershell.exe) sur la machine distante.|
+|**--powershell** |`dddd --powershell dddddd`|`--powershell` | Démarre une command Powershell (powershell.exe) sur la machine distante.|
 |<p>**-p** / **--persistence**</p>| `--persistence` | `--persistence`| Rend le client persistant au démarrage en changeant les clés du registre|
 |**-b** / **--back** |`--b `|`-b` | Reviens au menu du serveur.|
 |**-h** / **--help**|`--help`|`--help` |Affiche toutes les commandes du mode main.|

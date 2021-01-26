@@ -16,7 +16,7 @@ le RAT va se connecter.
 |**-a** / **--auto**| `--auto`| `--auto` | Active le mode persistance dès que <br />le client est exécuté|
 |**-p** / **--port**| `--port <port>`| `--port 8888`| Le numéro de port ou le<br /> client doit se connecter.|
 |**-i** / **--ip**| `--ip <address ip>`| `--ip 192.168.1.32`|L'adresse IP du serveur.|
-|**-r** / **--reconnect**| `--reconnect <time>`| `--reconnect 10`|Le nombre de <br />temps d'attente entre chaque tentative de reconnexion au serveur. |
+|**-r** / **--reconnect**| `--reconnect <time>`| `--reconnect 10`|Le nombre de <br />temps d'attente entre chaque <br /> tentative de reconnexion au serveur. |
 |**-n** / **--name**| `--name <name of rat>`| `--name my_rat.exe`|Le nom du RAT.|
 |**-rs** / **--registry**| `--registry <name>`| `--registry win_key`| Le nom de la valeur <br />de chaîne de la clef pour la persistance.|
 |**-pa** / **--password**| `--password <password>`| `--password linusIsBestOS`|Le mot de passe pour chiffrer<br /> et  déchiffrer les données sur le réseau.|

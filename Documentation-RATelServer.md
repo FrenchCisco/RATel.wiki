@@ -12,11 +12,11 @@ Le mode main est le mode principale du serveur. Il permet de faire de nombreuses
 
 |Argument|Syntax|Commant|
 |--------|------|-------|
-|**-t** / **--target**|`--target ID`|Cette commande permet de sélectionner un client (**Mode Session**).|
+|**-t** / **--target**|`--target ID`|Cette commande permet de sélectionner <br /> un client (**Mode Session**).|
 |**-ls** / **--list**|`--list`|Affiche tous les client avec leurs informations.|
 |**-sa** / **--selectAll**|`--selectAll`| Démarre le mode **Session broadcast**.|
-|**-cde** / **--connectionDisplayEnable**|`-cde`| Activez l'affichage des  informations sur le client (connexion et déconnexion).|
-|**-cdd** / **--connectionDisplayDisable**|`-cdd`| Desactive l'affichage des  informations sur le client (connexion et déconnexion).|
+|**-cde** / **--connectionDisplayEnable**|`-cde`| Activez l'affichage des  informations sur<br /> le client (connexion et déconnexion).|
+|**-cdd** / **--connectionDisplayDisable**|`-cdd`| Desactive l'affichage des  informations <br /> sur le client (connexion et déconnexion).|
 |**-h** / **--help**|`--help`|Affiche toutes les commandes du mode main.|
 
 #### Pic:

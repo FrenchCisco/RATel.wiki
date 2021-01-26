@@ -30,8 +30,8 @@ Le mode session permet de sélectionner une session(client) et de pouvoir intera
 |--------|------|-------|
 |**-c** |`-c "command"`| Exécute une seul commande est renvoi le résultat.|
 |**--command** |`--command`| Démarre une invite de commande (cmd .exe) sur la machine distante.|
-|**--powershell** |`--powershell`| Démarre une command Powershell (powershell.exe) sur la machine distante.|
-|**-p** / **--persistence**| `--persistence` | Rend le client persistant au démarrage en changeant les clés du registre|
+|**--powershell** |`--powershell`| Démarre une command Powershell (powershell.exe) sur <br /> la machine distante.|
+|**-p** / **--persistence**| `--persistence` | Rend le client persistant au démarrage en <br /> changeant les clés du registre|
 |**-b** / **--back** |`--back `| Reviens au menu du serveur.|
 |**-h** / **--help**|`--help`|Affiche toutes les commandes du mode main.|
 

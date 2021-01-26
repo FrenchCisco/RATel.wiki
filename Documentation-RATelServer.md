@@ -27,7 +27,7 @@ Le mode main est le mode principale du serveur. Il permet de faire de nombreuses
 Le mode session permet de sélectionner une session(client) et de pouvoir interagir avec lui comme par exemple: Exécution de commande,démarrer la persistance, etc.
 
 |Argument|Syntax|Example|Commant|
-|--------|--------|--------|-------|
+|--------|--------|------------------------|-------|
 |**-c** |`-c "command"`|`-c "ipconfig /all"` | Exécute une seul commande est renvoi le résultat.|
 |**--command** |`--command`|`--command` | Démarre une invite de commande (cmd .exe) sur la machine distante.|
 |**--powershell** |`--powershell`|`--powershell` | Démarre une command Powershell (powershell.exe) sur la machine distante.|

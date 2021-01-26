@@ -36,7 +36,7 @@ Le mode session permet de sélectionner une session(client) et de pouvoir intera
 |**-h** / **--help**|`--help`|`--help` |Affiche toutes les commandes du mode main.|
 
 
-**Attention toutes commandes exécuter avec cette fonction ne seront pas chiffrées sur le réseau. Si vous voulez exécuter des commandes chiffrées, utilisez la commande -c .**
+**Attention toutes commandes exécuter avec la fonction '--command' ou '--powershell' ne seront pas chiffrées sur le réseau. Si vous voulez exécuter des commandes chiffrées, utilisez la commande -c .**
 
 
 #### Pic:

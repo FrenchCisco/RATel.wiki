@@ -10,5 +10,13 @@ le RAT va se connecter.
 
 ## Arguments:
 
-|Argument|Syntax|Commant|
-|--------|------|-------|
+|Argument|Syntax|example|Commant|
+|--------|------|-------|-------|
+|**-h** <br /> **--help**| `--help`| `--help`|ddd
+|**-a** <br /> **--auto**| `--auto`| `--auto` | tss|
+|**-p** <br /> **--port**| `--port <port>`| `--port 8888`|ddd
+|**-i** <br /> **--ip**| `--ip <address ip>`| `--ip 192.168.1.32`|ddd
+|**-r** <br /> **--reconnect**| `--reconnect <time>`| `--reconnect 10`|ddd
+|**-n** <br /> **--name**| `--name <name of rat>`| `--name my_rat.exe`|ddd
+|**-rs** <br /> **--registry**| `--registry <name>`| `--registry win_key`|ddd
+|**-pa** <br /> **--password**| `--password <password>`| `--password linusIsBestOS`|ddd

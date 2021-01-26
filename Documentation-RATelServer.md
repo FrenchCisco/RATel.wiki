@@ -15,8 +15,8 @@ Le mode main est le mode principale du serveur. Il permet de faire de nombreuses
 |**-t** / **--target**|`--target ID`|`RatelServer> --target 8` |Cette commande permet de sélectionner un client (**Mode Session**).|
 |**-ls** / **--list**|`--list`|`RatelServer> --list`|Affiche tous les client avec leurs informations.|
 |**-sa** / **--selectAll**|`--selectAll`|`RatelServer> --selectAll` |Démarre le mode **Session broadcast**.|
-|**-cde** / <br /> --connectionDisplayEnable|`-cde`|`RatelServer> -cde` |Activez l'affichage des  informations sur le client (connexion et déconnexion).|
-|**-cdd** / <br /> **--connectionDisplayDisable**|`-cdd`|`RatelServer> -cdd` |Desactive l'affichage des  informations sur le client (connexion et déconnexion).|
+|**-cde** / --connectionDisplayEnable|`-cde`|`RatelServer> -cde` |Activez l'affichage des  informations sur le client (connexion et déconnexion).|
+|**-cdd** / --connectionDisplayDisable|`-cdd`|`RatelServer> -cdd` |Desactive l'affichage des  informations sur le client (connexion et déconnexion).|
 |**-h** / **--help**|`--help`|`RatelServer> --help` |Affiche toutes les commandes du mode main.|
 
 #### Pic:

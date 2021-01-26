@@ -3,10 +3,12 @@
 ---
 ## Fonctionnement :
 
-RATelGenerator permets de compiler le RAT (client). Le RAT est compiler avec MinGw. Le script prend en compte de nombreux arguments.
+RATelGenerator permet de compiler les  RATs (client), les RATs sont compilés avec Mingw. 
 
-Le comportement du RAT change en fonction des arguments passé. Le seul argument obligatoire est --ip pour déterminer sur quelle adresse IP 
-le RAT va se connecter. 
+Le script prend en compte de nombreux arguments, ce qui permet d'avoir un contrôle plus large et plus ciblé en fonction de votre situation ou de votre exigence.
+
+
+Le comportement du RAT change en fonction des arguments passés. Le seul argument obligatoire est IP pour déterminer sur quelle adresse IP le RAT va tenter se connecter.
 
 ## Arguments:
 
@@ -16,7 +18,7 @@ le RAT va se connecter.
 |**-a** / **--auto**| `--auto`| `--auto` | Active le mode persistance dès que <br />le client est exécuté|
 |**-p** / **--port**| `--port <port>`| `--port 8888`| Le numéro de port ou le client doit se <br />  connecter.|
 |**-i** / **--ip**| `--ip <address ip>`| `--ip 192.168.1.32`|L'adresse IP du serveur.|
-|**-r** / **--reconnect**| `--reconnect <time>`| `--reconnect 10`|Le nombre de temps d'attente entre <br /> chaque tentative de reconnexion <br /> au serveur. |
+|**-r** / **--reconnect**| `--reconnect <time>`| `--reconnect 10`|Le nombre de temps d'attente entre <br /> chaque tentative de reconnexion <br /> au serveur (en secondes). |
 |**-n** / **--name**| `--name <name of rat>`| `--name my_rat.exe`|Le nom du RAT.|
 |**-rs** / **--registry**| `--registry <name>`| `--registry win_key`| Le nom de la valeur de chaîne <br /> de la clef pour la persistance.|
 |**-pa** / **--password**| `--password <password>`| `--password linusIsBestOS`|Le mot de passe pour chiffrer et <br /> déchiffrer les données sur le réseau.|

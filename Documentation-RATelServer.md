@@ -12,7 +12,7 @@ Le mode main est le mode principale du serveur. Il permet de faire de nombreuses
 
 |Argument|Syntax|Commant|
 |--------|------|-------|
-|**-t** / **--target**|`--target session_ID`|Cette commande permet de<br />  sélectionner un client (**Mode Session**).|
+|**-t** / **--target**|`--target <session_ID>`|Cette commande permet de<br />  sélectionner un client (**Mode Session**).|
 |**-ls** / **--list**|`--list`|Affiche tous les client avec leurs informations.|
 |**-sa** / **--selectAll**|`--selectAll`| Démarre le mode **Session broadcast**.|
 |**-cde** / **--connectionDisplayEnable**|`-cde`| Activez l'affichage des  informations sur<br /> le client (connexion et déconnexion).|
@@ -28,7 +28,7 @@ Le mode session permet de sélectionner une session(client) et de pouvoir intera
 
 |Argument|Syntax|Commant|
 |--------|------|-------|
-|**-c** |`-c "command"`| Exécute une seul commande est renvoi le résultat.|
+|**-c** |`-c <"command">`| Exécute une seul commande est renvoi le résultat.|
 |**--command** |`--command`| Démarre une invite de commande (cmd .exe) sur la machine distante.|
 |**--powershell** |`--powershell`| Démarre une command Powershell (powershell.exe) sur la machine distante.|
 |**-p** / **--persistence**| `--persistence` | Rend le client persistant au démarrage en changeant les clés<br />du registre|
@@ -36,7 +36,7 @@ Le mode session permet de sélectionner une session(client) et de pouvoir intera
 |**-h** / **--help**|`--help`|Affiche toutes les commandes du mode main.|
 
 
-**Attention toutes commandes exécuter avec la fonction '--command' ou '--powershell' ne seront pas chiffrées sur le réseau. Si vous voulez exécuter des commandes chiffrées, utilisez la commande -c .**
+**Attention toutes commandes exécuter avec la fonction '--command' ou '--powershell' ne seront pas chiffrées sur le réseau. Si vous voulez exécuter des commandes chiffrées, utilisez l'arguemnt -c .**
 
 
 #### Pic:

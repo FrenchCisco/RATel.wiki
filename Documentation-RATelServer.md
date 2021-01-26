@@ -28,7 +28,7 @@ Le mode session permet de sélectionner une session(client) et de pouvoir intera
 
 |Argument|Syntax|Example|Commant|
 |--------|------|-------|-------|
-|**-c** |`-c "command"`|`-c "ipconfig /all"` | Exécute une seul commande est renvoi le résultat.|
+|**-c** |`-c "command"`|`192.168.1.36> -c "ipconfig /all"` | Exécute une seul commande est renvoi le résultat.|
 |**--command** |`--command`|`192.168.1.36> --command` | Démarre une invite de commande (cmd .exe) sur la machine distante.|
 |**--powershell** |`--powershell`|`192.168.1.36> --powershell` | Démarre une command Powershell (powershell.exe) sur la machine distante.|
 |**-p** / **--persistence**| `--persistence` | `192.168.1.36> --persistence`| Rend le client persistant au démarrage en changeant les clés du registre|
@@ -39,10 +39,6 @@ Le mode session permet de sélectionner une session(client) et de pouvoir intera
 **Attention toutes commandes exécuter avec cette fonction ne seront pas chiffrées sur le réseau. Si vous voulez exécuter des commandes chiffrées, utilisez la commande -c .**
 
 
-|Argument|Syntax|Example|Commant|
-| :---:  | :---:|:---:  |:---:  |
-|**-c** |`-c "command"`|`-c "ipconfig /all"` | Exécute une seul commande est renvoi le résultat.|
-|**--powershell** |`--powershell`|`192.168.1.36> --powershell` | Démarre une command Powershell (powershell.exe) sur la machine distante.|
 #### Pic:
 ![mod session](https://github.com/FrenchCisco/RATel/blob/main/docs/pics/mod_session.png)
 

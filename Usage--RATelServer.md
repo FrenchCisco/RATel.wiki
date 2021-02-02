@@ -14,10 +14,10 @@ Le mode main est le mode principal du serveur. Il permet de faire de nombreuses 
 |--------|------|-------|
 |**-t** / **--target**|`--target <session_ID>`|Cette commande permet de<br />  sélectionner un client (**Mode Session**).|
 |**-ls** / **--list**|`--list`|Affiche tous les clients avec leurs informations.|
-|**-sa** / **--selectAll**|`--selectAll`| Démarre le mode **broadcast**.|
 |**-cde** / **--connectionDisplayEnable**|`-cde`| Activer l'affichage des  informations sur<br /> le client (connexion et déconnexion).|
-|**-cdd** / **--connectionDisplayDisable**|`-cdd`| Desactive l'affichage des  informations <br /> sur le client (connexion et déconnexion).|
+|**-cdd** / **--connectionDisplayDisable**|`-cdd`| Désactive l'affichage des  informations <br /> sur le client (connexion et déconnexion).|
 |**-h** / **--help**|`--help`|Affiche toutes les commandes du mode main.|
+|**--broadcast**|`--broadcast`| Démarre le mode **broadcast**.|
 
 #### Pic:
 ![--help](https://github.com/FrenchCisco/RATel/blob/main/docs/pics/--help.png)
@@ -31,7 +31,9 @@ Le mode session permet de sélectionner une session (client) et de pouvoir inter
 |**-c** |`-c <"command">`| Exécute une seule commande et renvoie le résultat.|
 |**--command** |`--command`| Démarre une invite de commande (cmd .exe) sur la machine distante.|
 |**--powershell** |`--powershell`| Démarre une command Powershell (powershell.exe) sur la machine distante.|
-|**-p** / **--persistence**| `--persistence` | Rend le client persistant au démarrage en changeant les clés<br />du registre|
+|**--persistence**| `--persistence` | Rend le client persistant au démarrage en changeant les clés<br />du registre|
+|**--destruction**|`--destruction`| Comming soon.|
+|**--disconnection**|`--disconnection`| Comming soon.|
 |**-b** / **--back** |`--back `| Reviens au menu du serveur.|
 |**-h** / **--help**|`--help`|Affiche toutes les commandes du mode main.|
 

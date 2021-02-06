@@ -17,7 +17,8 @@ Le mode main est le mode principal du serveur. Il permet de faire de nombreuses 
 |**-cde** / **--connectionDisplayEnable**|`-cde`| Activer l'affichage des  informations sur<br /> le client (connexion et déconnexion).|
 |**-cdd** / **--connectionDisplayDisable**|`-cdd`| Désactive l'affichage des  informations <br /> sur le client (connexion et déconnexion).|
 |**-h** / **--help**|`--help`|Affiche toutes les commandes du mode main.|
-|**--broadcast**|`--broadcast`| Démarre le mode **broadcast**.|
+|**--broadcast**|`--broadcast`| Démarre le **mode broadcast**.|
+|--exit|`--exit`|Stop the server.|
 
 #### Pic:
 ![--help](https://github.com/FrenchCisco/RATel/blob/main/docs/pics/--help.png)

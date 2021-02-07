@@ -36,7 +36,7 @@ Le mode session permet de sélectionner une session (client) et de pouvoir inter
 |**--persistence**| `--persistence` | Rend le client persistant au démarrage en changeant les clés<br />du registre|
 |**--destruction**|`--destruction`| Comming soon.|
 |**--disconnection**|`--disconnection`| Comming soon.|
-|**-b** / **--back** |`--back `| Revient au menu du serveur.|
+|**-b** / **--back** |`--back `| Back to menu.|
 
 
 **Attention toutes commandes exécutées avec la fonction '--command' ou '--powershell' ne seront pas chiffrées sur le réseau. Si vous voulez exécuter des commandes chiffrées, utilisez l'argument -c .**
@@ -59,7 +59,7 @@ Le mode broadcast permet d'envoyer une commande à tous les clients.
 |**--persistence**| `--persistence` | Makes all clients persistent at startup by modifying the registry keys.
 |**--destruction**|`--destruction`| Removes all clients on all clients and cuts connections.|
 |**--disconnection**|`--disconnection`| Comming soon.|
-|**-b** / **--back** |`--back `| Revient au menu du serveur.|
+|**-b** / **--back** |`--back `| Back to menu.|
 
 #### Exemple de commande:
 `broadcast> -c "explorer.exe"` Envoie à tous les clients la commande explorer.exe

@@ -1,27 +1,27 @@
-**Cette documentation permet d'expliquer le fonctionnement du generator (RATelGenerator.py) ainsi que ses arguments.**
+**This documentation explains the operation of the generator (RATelGenerator.py) and its arguments.**
 
 ---
-## Fonctionnement :
+## Functioning :
 
-RATelGenerator permet de compiler les  RATs (client), les RATs sont compilés avec Mingw. 
+RATelGenerator allows to compile RATs (client), RATs are compiled with Mingw. 
 
-Le script prend en compte de nombreux arguments, ce qui permet d'avoir un contrôle plus large et plus ciblé en fonction de votre situation ou de votre exigence.
+The script takes into account many arguments, which allows to have a wider and more targeted control according to your situation or requirement.
 
 
-Le comportement du RAT change en fonction des arguments passés. Le seul argument obligatoire est IP pour déterminer sur quelle adresse IP le RAT va tenter de se connecter.
+The behavior of the RAT changes according to the past arguments. The only mandatory argument is IP to determine which IP address the RAT will try to connect to.
 
 ## Arguments:
 
 |Argument|Syntax|example|Commant|
 |--------|------|-------|-------|
 |**-h** / **--help**| `--help`| `--help`| Show this help message|
-|**-a** / **--auto**| `--auto`| `--auto` | Active le mode persistance dès que <br />le client est exécuté|
-|**-p** / **--port**| `--port <port>`| `--port 8888`| Le numéro de port où le client doit se <br />  connecter.|
+|**-a** / **--auto**| `--auto`| `--auto` | Activates persistence mode as soon as <br />the client is executed.|
+|**-p** / **--port**| `--port <port>`| `--port 8888`| The port number where the client should <br /> connect to.|
 |**-i** / **--ip**| `--ip <address ip>`| `--ip 192.168.1.32`|L'adresse IP du serveur.|
-|**-r** / **--reconnect**| `--reconnect <time>`| `--reconnect 10`| Le nombre de temps d'attente entre <br /> chaque tentative de reconnexion <br /> au serveur (en secondes). |
-|**-n** / **--name**| `--name <name of rat>`| `--name my_rat.exe`|Le nom du RAT.|
-|**-rs** / **--registry**| `--registry <name>`| `--registry win_key`| Le nom de la valeur de chaîne <br /> de la clé pour la persistance.|
-|**-pa** / **--password**| `--password <password>`| `--password linusIsBestOS`| Le mot de passe pour chiffrer et <br /> déchiffrer les données sur le réseau.|
+|**-r** / **--reconnect**| `--reconnect <time>`| `--reconnect 10`| The number of wait times between <br /> each reconnection attempt <br /> to the server (in seconds).|
+|**-n** / **--name**| `--name <name of rat>`| `--name my_rat.exe`|The name of the RAT.|
+|**-rs** / **--registry**| `--registry <name>`| `--registry win_key`|The name of the string value <br /> of the key for persistence.|
+|**-pa** / **--password**| `--password <password>`| `--password linusIsBestOS`| The password to encrypt and <br /> decrypt data on the network.|
 
 ## Exemple de commande
 

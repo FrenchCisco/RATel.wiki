@@ -23,12 +23,10 @@ $ sudo apt-get install git python3 python3-pip mingw-w64
 
 1. Go to the "RATel/setup" folder.
 ```
-
 $ cd RATel/setup
 ```
 2. Install the dependencies.
 
 ```
-
 $ pip3 install -r requirement.txt
 ```

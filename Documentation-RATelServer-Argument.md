@@ -16,9 +16,9 @@ Once the HANDSHAKE is finished, the server stores all the information received (
 ## Arguments:  
 |Argument|Syntax|Example|Commant|
 |--------|------|-------|-------|
-|**-i** / **--ip**| `--ip <ip of server>``| `-i 127.0.0.1`| The ip address of the server, this is handy if you have several IP addresses.
+|**-i** / **--ip**| `--ip <ip of server>`| `-i 127.0.0.1`| The ip address of the server, this is handy if you have several IP addresses.
 |**-p** / **--port**| `--port <port of server>``| `--port 4444`| The listening port of the server.|
-|**-t** / **--time** | `--time <seconds>``| `--time 120` | The number of seconds that a message is automatically sent to check if the connection is alive or dead.|
+|**-t** / **--time** | `--time <seconds>`| `--time 120` | The number of seconds that a message is automatically sent to check if the connection is alive or dead.|
 |**-pa** /**--password** | `--password <your password>` | `--password ciscoTheBoss` | The password for encrypting and decrypting data on the network. If the password is not the same as the client then it will be impossible to decrypt the messages.
 |**-c** / **--clean**| `--clean`| `--clean`| Cleans up all data in the SQLite database. |
 |**-d** / **--display** | `--display` | `--display`| Disables the display of client information (logout and incoming connection).|

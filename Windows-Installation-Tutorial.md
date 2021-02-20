@@ -12,8 +12,7 @@ If you want to compile RATs (client) from Windows, you must have MinGw on your m
 3. Once all MinGw dependencies are installed, copy the folder path where MinGw binaries are normally located to "C:\MinGw\bin" and save this folder in the system variable PATH.
 
 ##### Pics:
-![mingw setup](https://github.com/FrenchCisco/RATel/blob/main/docs/pics/tuto_mingw_2.png)
-
+[![tuto-mingw-2.png](https://i.postimg.cc/bw9TDfKS/tuto-mingw-2.png)](https://postimg.cc/mPhMJJZT)
 
 #### **Python3:**
 
@@ -23,7 +22,7 @@ You must have Python3 on your machine, because the server (RATelServer.py) and t
 2. Install Python3.
 
 Make sure that Python and G++ (MinGw) can run from the Windows command, if one of the programs does not run, then add the program path to the PATH variable on your system. 
-![path var](https://github.com/FrenchCisco/RATel/blob/main/docs/pics/6.png)
+[![6.png](https://i.postimg.cc/4NtwG9P5/6.png)](https://postimg.cc/RNSwQqj6)
 
 ---
 ### Second step: Download the RATel repository.
@@ -32,7 +31,7 @@ Make sure that Python and G++ (MinGw) can run from the Windows command, if one o
 3. Once the repository is uploaded, you must get a zip file. 
 4. Extract the zip file. 
 ##### Pic:
-![download](https://github.com/FrenchCisco/RATel/blob/main/docs/pics/down_code.png)
+[![down-code.png](https://i.postimg.cc/506qRYj8/down-code.png)](https://postimg.cc/vgwV1mrm)
 
 ---
 ### Third step: Run win_setup.py
@@ -44,5 +43,5 @@ The "win_setup.py" script allows to install all Python libraries, then to check 
 If you get "Finished installation" it means that all dependencies for the RATel project are installed on your machine. If you get an error message, check all the steps previously mentioned in this tutorial. If you still get an error message, please leave me a way out at https://github.com/FrenchCisco/RATel/issues.
 
 ##### Pic:
-![win setup](https://github.com/FrenchCisco/RATel/blob/main/docs/pics/setup1.png)
+[![setup1.png](https://i.postimg.cc/brSDQ1rF/setup1.png)](https://postimg.cc/dZvVFk88)
 ---

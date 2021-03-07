@@ -2,7 +2,7 @@
 ---
 ## Installation and configuration of all dependencies on Windows:
 
-## First step: Download and install Python3 and MinGw.
+## First step: Download and install Python3 MinGw and Sqlite3.
 #### **MinGw:**
 
 If you want to compile RATs (client) from Windows, you must have MinGw on your machine.

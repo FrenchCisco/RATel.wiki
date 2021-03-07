@@ -44,4 +44,9 @@ If you get "Finished installation" it means that all dependencies for the RATel 
 
 ##### Pic:
 [![setup1.png](https://i.postimg.cc/brSDQ1rF/setup1.png)](https://postimg.cc/dZvVFk88)
+
+### Fourth step: 
+
+Install Sqlite3. 
+https://www.sqlite.org/index.html
 ---
